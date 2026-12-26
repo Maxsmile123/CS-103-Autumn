@@ -1,0 +1,7 @@
+add 101 Ivan Petrov 205
+add 102 Anna Smirnova 101
+add 103 Oleg Ivanov 205
+add 104 Maria Kozlova 101
+add 101 Dmitry Sokolov 310
+remove 101
+add 105 Elena Volkova 101
