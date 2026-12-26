@@ -1,0 +1,9 @@
+add 1 Anastasia Danilova 103
+add 2 Maria Kozubenko 103
+add 3 Ivan Petrov 101
+add 4 Anna Antonova 103
+add 5 Denis Smirnov 102
+add 6 Alex Volkov 105
+add 7 Sofia Ivanova 101
+remove 5
+add 8 Olga Orlova 102
